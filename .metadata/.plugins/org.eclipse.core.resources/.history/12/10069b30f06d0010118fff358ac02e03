@@ -1,0 +1,5 @@
+package com.js.server.communication;
+
+public interface ProductClient {
+
+}

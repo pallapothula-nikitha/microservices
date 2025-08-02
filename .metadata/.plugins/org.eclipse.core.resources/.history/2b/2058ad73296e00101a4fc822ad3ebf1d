@@ -1,0 +1,5 @@
+package com.js.server;
+
+public class ProductServiceConfig {
+
+}

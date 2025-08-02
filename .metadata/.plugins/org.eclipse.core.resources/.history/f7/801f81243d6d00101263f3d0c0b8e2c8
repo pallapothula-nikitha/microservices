@@ -1,0 +1,5 @@
+package com.js.server.controller;
+
+public class ProductController {
+
+}
